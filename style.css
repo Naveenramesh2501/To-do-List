@@ -1,0 +1,198 @@
+body{
+font-family:'Segoe UI';
+margin:0;
+background:linear-gradient(120deg,#4facfe,#00f2fe);
+min-height:100vh;
+}
+
+header{
+background:white;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 5px 20px rgba(0,0,0,0.15);
+}
+
+h1{
+margin:0;
+letter-spacing:1px;
+}
+
+.stats span{
+margin-left:20px;
+font-size:15px;
+font-weight:500;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:30px;
+}
+
+/* Task Form */
+
+.task-form{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 8px 25px rgba(0,0,0,0.15);
+margin-bottom:25px;
+transition:0.3s;
+}
+
+.task-form:hover{
+transform:translateY(-3px);
+}
+
+input,textarea,select{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:6px;
+border:1px solid #ddd;
+font-size:14px;
+transition:0.2s;
+}
+
+input:focus,textarea:focus,select:focus{
+border-color:#4facfe;
+outline:none;
+box-shadow:0 0 5px rgba(79,172,254,0.5);
+}
+
+button{
+background:linear-gradient(45deg,#4facfe,#00c6ff);
+border:none;
+color:white;
+padding:12px;
+cursor:pointer;
+border-radius:6px;
+font-weight:bold;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+/* Search + Filter */
+
+.task-controls{
+display:flex;
+gap:10px;
+margin-bottom:20px;
+}
+
+/* Task Card */
+
+ul{
+padding:0;
+}
+
+li{
+list-style:none;
+background:white;
+padding:18px;
+margin-bottom:15px;
+border-radius:10px;
+box-shadow:0 6px 18px rgba(0,0,0,0.15);
+transition:0.3s;
+position:relative;
+}
+
+li:hover{
+transform:translateY(-4px);
+}
+
+/* Completed task */
+
+.completed{
+text-decoration:line-through;
+opacity:0.6;
+}
+
+/* Title */
+
+.task-title{
+font-size:18px;
+font-weight:bold;
+margin-bottom:5px;
+}
+
+/* Info */
+
+.task-info{
+font-size:13px;
+margin:5px 0;
+color:#555;
+}
+
+/* Priority Badge */
+
+.badge{
+padding:4px 10px;
+border-radius:20px;
+font-size:11px;
+color:white;
+margin-left:5px;
+}
+
+.low{background:#2ecc71;}
+.medium{background:#f39c12;}
+.high{background:#e74c3c;}
+
+/* Due date warning */
+
+.overdue{
+color:red;
+font-weight:bold;
+}
+
+/* Buttons */
+
+.actions button{
+margin-right:5px;
+font-size:12px;
+padding:7px 12px;
+border-radius:20px;
+}
+
+.complete{
+background:#27ae60;
+}
+
+.delete{
+background:#e74c3c;
+}
+
+.edit{
+background:#f39c12;
+}
+
+/* Progress Bar */
+
+.progress{
+height:6px;
+background:#eee;
+border-radius:5px;
+margin-top:10px;
+overflow:hidden;
+}
+
+.progress-bar{
+height:100%;
+background:#4facfe;
+width:0%;
+transition:0.4s;
+}
+
+/* Empty message */
+
+.empty{
+text-align:center;
+color:white;
+font-size:18px;
+margin-top:40px;
+}
